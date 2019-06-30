@@ -20,15 +20,19 @@ The main objective of this lab work is to get handsome experience on some of the
 * Replacing the old values in the dictionary with new sorted values based on marks to their respective keys
 * Displaying the dictionary after sorting based on marks.
 ### Workflow
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(180).png)
 ### Output
-
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(186).png)
 ## Problem-2 : Finding longest substring without repeating characters
 ### Approach
 * Read the input string(str) from console
 * longestString() is defined which prints the longest substrings without repeating characters with their lengths. str is passed as input parameter to the function.
 * loops through each character in it string. If it is present in the list, a copy of it is stored. Later on, substring is extracted from starting character to the scanned character and this process continues.
 * b[] contains list of all possible substrings without repeating characters. Max length of each substring in list b is calculated and substring with max length is displayed 
-
+### Workflow
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(187).png)
+### Output
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(188).png)
 ## Problem - 3 : Airline Booking Reservation System
 ### Approach
 We have created five classes Flight, passenger, Employee, Fare, Baggage, Ticket. Each class members are intialized by using init constructor.
@@ -39,7 +43,9 @@ We have created five classes Flight, passenger, Employee, Fare, Baggage, Ticket.
 **Fare Class** : Fare class inherits the Baggage class. It generates the fare by including all costs like bag_fare, transaction type.    
 **Ticket Class** : Ticket class shows multiple inheritance. It inherits both Passenger and Fare class. Fare class inherits the Baggage class.Depending upon the class type it gives the overall fare for the itinerary.    
 ### Workflow
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(189).png)
 ### Output
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(190).png)
 
 
 
