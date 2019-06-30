@@ -38,6 +38,9 @@ We have created five classes Flight, passenger, Employee, Fare, Baggage, Ticket.
 **Baggage Class** : Cabin_bag and bag_fare are class the class members, Checked bag is the data member which is initialized while object creation. If the number of checked bags are greater than 2 then bag_fare is increased by 100.      
 **Fare Class** : Fare class inherits the Baggage class. It generates the fare by including all costs like bag_fare, transaction type.    
 **Ticket Class** : Ticket class shows multiple inheritance. It inherits both Passenger and Fare class. Fare class inherits the Baggage class.Depending upon the class type it gives the overall fare for the itinerary.
+###Workflow
+###Output
+
 
 
 
