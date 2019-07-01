@@ -56,8 +56,11 @@ We have created five classes Flight, passenger, Employee, Fare, Baggage, Ticket.
 * Creating the regression model and training it by providing the train data
 * Predicting the target class. In multiple regression, model evaluation is performed by using Mean square error and r2_score
 * Calculating the Mean Square Error and R2 score
-* A multiple regression model is evaluated as good if its Mean Square Error is low and R2_score is high. What we observed from this program is before performing EDA Mean Square Error is high and R2 score is low. After performing EDA, Mean Square Error is low and R2_score is high 
-
+* A multiple regression model is evaluated as good if its Mean Square Error is low and R2_score is high. What we observed from this program is before performing EDA Mean Square Error is high and R2 score is low. After performing EDA, Mean Square Error is low and R2_score is high.
+### Workflow
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(191).png)
+### Output
+![](https://github.com/pradeepika1997/Python-Deep-learning-programming/raw/master/LAB-1/Screenshots/Screenshot%20(192).png)
 
 
 
