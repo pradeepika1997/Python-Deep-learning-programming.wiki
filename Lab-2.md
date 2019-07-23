@@ -1,4 +1,4 @@
-# Lab Assignment - 3
+# Lab Assignment - 2
 
 **Team Member-1** : Sindhusha Tiyyagura   
 **Class id** : 39   
